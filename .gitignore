@@ -1,0 +1,20 @@
+# Gradle / Android
+.gradle/
+.kotlin/
+build/
+app/build/
+*.iml
+.idea/
+captures/
+
+# Local machine configuration
+local.properties
+
+# Signing material (keep locally, never publish)
+keystore.properties
+keystore/
+
+# OS / logs
+*.log
+.DS_Store
+Thumbs.db
